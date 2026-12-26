@@ -1,6 +1,6 @@
 # PSI Training
 
-Cognitive training app for **PSI (Processing Speed Index)** — inspired by WAIS-style subtests.
+Cognitive training app for **PSI (Processing Speed Index)**, inspired by WAIS-style subtests.
 
 Two game modes: **Symbol-Match** and **Coding**, with PSI scoring, stats, and charts.
 
@@ -29,11 +29,11 @@ npm run dev      # Vite dev server on :3000
 npm run build    # production build
 ```
 
-No API key required — fully local.
+No API key required; fully local.
 
 ## Screenshots
 
-_Coming soon — PRs with game screenshots/GIFs welcome._
+_Coming soon. PRs with game screenshots/GIFs welcome._
 
 ## PWA
 
